@@ -6,11 +6,11 @@
 
 
 
-* 20h00 - 22h00 : Apprentissage de Python 
+* 20h00 - 22h00 : Apprentissage de Python
 
 
 
-\## Mardi 
+\## Mardi
 
 
 
@@ -22,7 +22,7 @@
 
 
 
-* 20h00 - 00h00 : Etude des mathématiques
+* 20h00 - 00h00 : Etude de la statistique et de la probabilité
 
 
 
@@ -30,5 +30,5 @@
 
 
 
-* 14h00 - 17h00 : Initiation à l'intelligence artificielle , dirigée par l'AICE d' Abomey 
+* 14h00 - 17h00 : Initiation à l'intelligence artificielle , dirigée par l'AICE d' Abomey
 
